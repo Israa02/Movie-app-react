@@ -1,0 +1,73 @@
+.filter-container {
+  background: linear-gradient(135deg, #ffe6eb, #fff0f5);
+  padding: 25px 35px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(255, 182, 193, 0.4);
+  max-width: 600px;
+  margin: 30px auto;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.filter-title {
+  color: #d63384;
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 4px rgba(255, 182, 193, 0.5);
+}
+
+.filter-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: stretch;
+}
+
+.filter-field {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.filter-label {
+  color: #b31b6c;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.filter-input,
+.filter-select {
+  border: 1px solid #f8b6c8;
+  border-radius: 14px;
+  padding: 10px 14px;
+  font-size: 1rem;
+  color: #5a295e;
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+.filter-input:focus,
+.filter-select:focus {
+  border: 1px solid #d63384;
+  box-shadow: 0 0 0 3px rgba(255, 192, 203, 0.4);
+}
+
+.btn-filter {
+  background: linear-gradient(90deg, #ff6f91, #ff8fab);
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 14px;
+  padding: 12px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(255, 105, 180, 0.4);
+  width: 100%;
+}
+
+.btn-filter:hover {
+  background: linear-gradient(90deg, #ff8fab, #ffa6c9);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(255, 182, 193, 0.6);
+}

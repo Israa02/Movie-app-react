@@ -1,0 +1,84 @@
+/* Conteneur principal de la carte */
+.card {
+  background: linear-gradient(135deg, #fff0f5, #ffe6eb) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 8px 20px rgba(255, 182, 193, 0.5) !important;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  margin: 10px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 500px; 
+  overflow: hidden;
+}
+
+/* Hover effet */
+.card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 12px 30px rgba(255, 105, 180, 0.6);
+}
+
+/* Image de la carte */
+.card-img-top {
+  height: 250px; 
+  object-fit: cover;
+  object-position: center; 
+  transition: opacity 0.3s ease;
+}
+
+/* Hover sur l'image */
+.card:hover .card-img-top {
+  opacity: 0.95;
+}
+
+/* Corps de la carte */
+.card-body {
+  padding: 16px;
+  color: #5a295e;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1; 
+}
+
+/* Titre */
+.card-title {
+  color: #d63384;
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+  text-align: center;
+  min-height: 2.5rem; 
+}
+
+/* Description */
+.card-text {
+  font-size: 0.95rem;
+  color: #6b346b;
+  margin-bottom: 12px;
+  text-align: justify;
+  line-height: 1.4;
+  flex-grow: 1; 
+  overflow: hidden; 
+}
+
+/* Bouton rating */
+.card .btn-primary {
+  background: linear-gradient(90deg, #ff6f91, #ff8fab);
+  border: none;
+  border-radius: 12px;
+  width: 100%;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin-top: auto; 
+}
+
+/* Hover sur le bouton */
+.card .btn-primary:hover {
+  background: linear-gradient(90deg, #ff8fab, #ffa6c9);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(255, 182, 193, 0.6);
+}
+
+
